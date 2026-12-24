@@ -1,4 +1,4 @@
-package BasicDSA.Java8;
+/*package BasicDSA.Java8;
 
 import Java8.Student;
 
@@ -67,4 +67,4 @@ public class ExploreStream {
         long javaStudentsCount = students.stream().filter(student -> student.getSubjects().contains("Java")).count();
         System.out.println(javaStudentsCount);
     }
-}
+}*/

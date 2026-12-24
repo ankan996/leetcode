@@ -1,4 +1,4 @@
-package BasicDSA.Java8_1;
+/*package BasicDSA.Java8_1;
 
 import Java8_1.Student;
 
@@ -281,4 +281,4 @@ public class ExploreStream {
         System.out.println(namesByAge);
 // 24. PartitioningBy: Split students into pass/fail groups (marks >= 40)
     }
-}
+}*/
